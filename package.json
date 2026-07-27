@@ -1,0 +1,27 @@
+{
+  "name": "overxyz-bot",
+  "version": "1.0.0",
+  "description": "Bot de comunidade Discord — overxyz",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node src/deploy-commands.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "overxyz",
+    "community"
+  ],
+  "author": "overxyz",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "tesseract.js": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
